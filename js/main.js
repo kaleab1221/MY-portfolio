@@ -2,7 +2,7 @@
  * ============================================================================
  * 🏢 KALEEGZIABHER FEKEDE // ARCHITECTURAL DESIGNER & CREATIVE DIRECTOR
  * 🌟 KB CREATIVE — Spatial Architecture, 3D Visualization & Brand Systems
- * Contact: kaleabjr22@gmail.com • +251 941263180
+ * Contact: kaleabjr22@gmail.com • +251 941 263 180
  * ============================================================================
  */
 
@@ -107,7 +107,7 @@ const KB_PROJECTS = [
   // MOD-01: G+2 FAMILY RESIDENCE
   {
     "id": "kara-g2-family-residence",
-    "service": "G+2+Terrace Residential Architecture & Daylight Simulation",
+    "service": "G+2 + Terrace Residential Architecture & Daylight Simulation",
     "role": "Lead Architectural Designer & 3D Visualizer (KB CREATIVE)",
     "software": [
       "Autodesk Revit",
@@ -121,7 +121,7 @@ const KB_PROJECTS = [
     "practiceLabel": "Residential Architecture & Visualization",
     "year": "2026",
     "gridRef": "MOD-01",
-    "sizeContext": "Kara, Addis Ababa | 250 m² Plot • G+2+Terrace • 10 Multi-View Perspectives & Floor Plans",
+    "sizeContext": "Kara, Addis Ababa | 250 m² Plot • G+2 + Terrace • 10 Multi-View Perspectives & Floor Plans",
     "location": "Kara, Addis Ababa | 250 m² Plot",
     "client": "Private Family Residence Commission",
     "scale": "G+2 + Rooftop Terrace (250 m² Plot, 480 m² Gross Built Area)",
@@ -1859,7 +1859,7 @@ const KB_I18N = {
     phone_label: "Phone:",
     status_strip_location: "✦ STUDIO // WOLKITE & ADDIS ABABA, ETHIOPIA [8.04°N, 37.85°E]",
     status_strip_standing: "STUDIO: SPATIAL ARCHITECTURE & BRAND IDENTITY",
-    status_strip_contact: `TEL: <a href="tel:+251941263180" style="color: inherit; text-decoration: none; font-weight: 700;">+251 941263180</a> • 2026 COMMISSIONS OPEN`,
+    status_strip_contact: `TEL: <a href="tel:+251941263180" style="color: inherit; text-decoration: none; font-weight: 700;">+251 941 263 180</a> • 2026 COMMISSIONS OPEN`,
     brand_sub: "SPATIAL ARCHITECTURE & BRAND IDENTITY",
     nav_home: "HOME",
     nav_about: "ABOUT",
@@ -1954,7 +1954,7 @@ const KB_I18N = {
     faq_q3: "What files or information are needed to start a 3D visualization project?",
     faq_a3: "To initiate a 3D visualization commission, you can provide CAD files (.dwg), 3D models (Revit, Rhino, SketchUp, or Blender), architectural PDF drawings, or even hand-sketched floor plans with dimensions. Providing reference imagery, landscape context, or preferred material palettes accelerates the lighting and texturing phase.",
     faq_q4: "Do you accept remote and international commissions outside Ethiopia?",
-    faq_a4: "Yes. While based between Wolkite University and Addis Ababa, Ethiopia, KB CREATIVE actively collaborates with international developers, architects, and private clients worldwide. Digital collaboration is conducted seamlessly via Telegram (<a href=\"https://t.me/Kalegzi_7\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--brand-yellow); text-decoration:none; font-weight:700;\">@Kalegzi_7</a>), email, Google Meet, and secure cloud storage.",
+    faq_a4: "Yes. While based between Wolkite University and Addis Ababa, Ethiopia, KB CREATIVE actively collaborates with international developers, architects, and private clients worldwide. Digital collaboration is conducted seamlessly via Telegram (<a href=\"https://t.me/Kalegzi_7\" target=\"_blank\" rel=\"noopener\" class=\"faq-inline-link\">@Kalegzi_7</a>), email, Google Meet, and secure cloud storage.",
     faq_q5: "What is the typical turnaround timeline for deliverables?",
     faq_a5: "Turnaround timelines are calibrated to scope: high-fidelity 3D renderings (3–5 perspectives) are typically delivered within <strong>3 to 7 business days</strong>. Comprehensive residential concepts, interior spatial renovation designs, or corporate brand identity suites range between <strong>1 to 3 weeks</strong> with structured milestone check-ins.",
     faq_q6: "Can I commission a unified Spatial Architecture and Brand Identity package?",
@@ -2007,7 +2007,7 @@ const KB_I18N = {
     phone_label: "ስልክ:",
     status_strip_location: "✦ ስቱዲዮ // ወልቂጤ እና አዲስ አበባ፣ ኢትዮጵያ [8.04°N, 37.85°E]",
     status_strip_standing: "ስቱዲዮ: የቦታ አርክቴክቸር እና የብራንድ ማንነት",
-    status_strip_contact: `ስልክ: <a href="tel:+251941263180" style="color: inherit; text-decoration: none; font-weight: 700;">+251 941263180</a> • ለ2026 ክፍት`,
+    status_strip_contact: `ስልክ: <a href="tel:+251941263180" style="color: inherit; text-decoration: none; font-weight: 700;">+251 941 263 180</a> • ለ2026 ክፍት`,
     brand_sub: "የቦታ አርክቴክቸር እና የብራንድ ማንነት",
     nav_home: "መነሻ",
     nav_about: "ስለ እኔ",
@@ -2102,7 +2102,7 @@ const KB_I18N = {
     faq_q3: "የ3D ቪዥዋላይዜሽን ስራ ለመጀመር ምን አይነት ፋይሎች ያስፈልጋሉ?",
     faq_a3: "የCAD ፋይሎች (.dwg)፣ የ3D ሞዴሎች (Revit፣ Rhino፣ SketchUp)፣ የPDF ፕላኖች ወይም በእጅ የተሳሉ መለኪያ ያላቸው ስኬቾችን መስጠት ይችላሉ። የቦታውን ፎቶዎች እና የሚፈልጓቸውን የቀለም ምርጫዎች ማካተት ስራውን ያፋጥነዋል።",
     faq_q4: "ከኢትዮጵያ ውጭ ያሉ አለምአቀፍ ስራዎችን በኦንላይን ይቀበላሉ?",
-    faq_a4: "አዎ። በወልቂጤ ዩኒቨርሲቲ እና በአዲስ አበባ የምንገኝ ቢሆንም፣ በቴሌግራም (<a href=\"https://t.me/Kalegzi_7\" target=\"_blank\" rel=\"noopener\" style=\"color:var(--brand-yellow); text-decoration:none; font-weight:700;\">@Kalegzi_7</a>)፣ በኢሜይል እና በኦንላይን ስብሰባዎች ከአለም ዙሪያ ካሉ ደንበኞች ጋር በተሳካ ሁኔታ እንሰራለን።",
+    faq_a4: "አዎ። በወልቂጤ ዩኒቨርሲቲ እና በአዲስ አበባ የምንገኝ ቢሆንም፣ በቴሌግራም (<a href=\"https://t.me/Kalegzi_7\" target=\"_blank\" rel=\"noopener\" class=\"faq-inline-link\">@Kalegzi_7</a>)፣ በኢሜይል እና በኦንላይን ስብሰባዎች ከአለም ዙሪያ ካሉ ደንበኞች ጋር በተሳካ ሁኔታ እንሰራለን።",
     faq_q5: "አንድን ፕሮጀክት ለማጠናቀቅ ምን ያህል ጊዜ ይወስዳል?",
     faq_a5: "እንደ ስራው ስፋት ይወሰናል፦ ከፍተኛ ጥራት ያላቸው የ3D ምስሎች (ከ3-5 እይታዎች) በ<strong>ከ3 እስከ 7 የስራ ቀናት</strong> ውስጥ ይደርሳሉ። አጠቃላይ የመኖሪያ ህንፃ ዲዛይኖች እና የብራንድ መለያ ስራዎች ከ<strong>1 እስከ 3 ሳምንታት</strong> ሊወስዱ ይችላሉ።",
     faq_q6: "የህንፃ ንድፍ እና የብራንድ መለያ ስራን በአንድ ላይ ማዘዝ ይቻላል?",
@@ -2414,7 +2414,7 @@ function initProjectsArchive() {
 
         <!-- Media Carousel with Exposed Multi-Slide Controls -->
         <div class="carousel-media-wrap" onclick="openCaseStudy('${item.id}')" title="Click to open case study">
-          <img src="${currentSlide.url}" alt="${localizedItem.title}" class="carousel-slide-img" id="img-${item.id}" loading="lazy" decoding="async" style="${currentSlide.fit === 'contain' ? `object-fit: contain; background: ${currentSlide.bg || '#041B2B'};`: ''}">
+          <img src="${currentSlide.url}" alt="${localizedItem.title}" class="carousel-slide-img" id="img-${item.id}" decoding="async" style="${currentSlide.fit === 'contain' ? `object-fit: contain; background: ${currentSlide.bg || '#041B2B'};`: ''}">
 
           <!-- Slide Counter Badge (01 / 05) -->
           <span class="slide-counter-badge font-mono" id="counter-${item.id}">${String(currentIdx + 1).padStart(2, '0')} / ${String(totalSlides).padStart(2, '0')}</span>
