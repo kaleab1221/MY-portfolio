@@ -1,7 +1,7 @@
 /**
  * ============================================================================
  * 🏢 KALEEGZIABHER FEKEDE // ARCHITECTURAL DESIGNER & CREATIVE DIRECTOR
- * 🌟 KB CREATIVE — Spatial Architecture, 3D Visualization & Brand Systems
+ * 🌟 KALEEGZIABHER PORTIFOLIO — Spatial Architecture, 3D Visualization & Brand Systems
  * Contact: kaleabjr22@gmail.com • +251 941 263 180
  * ============================================================================
  */
@@ -18,7 +18,7 @@ function safeRun(name, fn) {
   try {
     fn();
   } catch (err) {
-    console.error(`[KB CREATIVE] Error initializing ${name}:`, err);
+    console.error(`[KALEEGZIABHER PORTIFOLIO] Error initializing ${name}:`, err);
   }
 }
 
@@ -108,7 +108,7 @@ const KB_PROJECTS = [
   {
     "id": "kara-g2-family-residence",
     "service": "G+2 + Terrace Residential Architecture & Daylight Simulation",
-    "role": "Lead Architectural Designer & 3D Visualizer (KB CREATIVE)",
+    "role": "Lead Architectural Designer & 3D Visualizer (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Autodesk Revit",
       "D5 Render",
@@ -201,7 +201,7 @@ const KB_PROJECTS = [
   {
     "id": "acute-engineering-office-renovation",
     "service": "Interior Architecture & Workplace Renovation",
-    "role": "Lead Interior Architect & Spatial Designer (KB CREATIVE)",
+    "role": "Lead Interior Architect & Spatial Designer (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "AutoCAD",
       "Rhino 3D",
@@ -265,7 +265,7 @@ const KB_PROJECTS = [
   {
     "id": "mixed-use-tower-gubre",
     "service": "Mixed-Use Architecture & Commercial Planning",
-    "role": "Lead Architectural Designer & 3D Visualization Artist (KB CREATIVE)",
+    "role": "Lead Architectural Designer & 3D Visualization Artist (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "AutoCAD",
       "Rhino 3D",
@@ -329,7 +329,7 @@ const KB_PROJECTS = [
   {
     "id": "climate-responsive-residence-diredawa",
     "service": "Bioclimatic Residential Architecture",
-    "role": "Lead Architectural Designer & Passive Solar Strategist (KB CREATIVE)",
+    "role": "Lead Architectural Designer & Passive Solar Strategist (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "AutoCAD",
       "Rhino 3D",
@@ -390,7 +390,7 @@ const KB_PROJECTS = [
     "id": "vertical-sports-wellness-center",
     "hidden": true,
     "service": "Sports Architecture & Structural Steel Truss Design",
-    "role": "Lead Architectural Designer & 3D Visualizer (KB CREATIVE)",
+    "role": "Lead Architectural Designer & 3D Visualizer (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "AutoCAD",
       "Rhino 3D",
@@ -449,7 +449,7 @@ const KB_PROJECTS = [
     "id": "bamboo-ferrocement-sustainable-housing",
     "hidden": true,
     "service": "Sustainable Eco-Housing & Appropriate Technology",
-    "role": "Lead Architectural Designer & Material Researcher (KB CREATIVE)",
+    "role": "Lead Architectural Designer & Material Researcher (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "AutoCAD",
       "SketchUp",
@@ -507,7 +507,7 @@ const KB_PROJECTS = [
   {
     "id": "sura-electronics-brand-identity",
     "service": "AI Hardware & Tech Brand Identity System",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -521,7 +521,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-07",
     "sizeContext": "Hexagonal Lightning Bolt Monogram • Dual-Tone Business Cards • Tactical Gear • 7 Perspectives",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "SURA Electronics (suraelectronics.com)",
     "scale": "Comprehensive AI-Powered Hardware, IoT Wearable & Corporate Identity Ecosystem",
     "medium": "Geometric Hexagonal Monogram, Electric Lime (#CCFF00) & Obsidian Carbon (#000000), 3D Corner LED Billboard & OLED Wearable",
@@ -580,7 +580,7 @@ const KB_PROJECTS = [
   {
     "id": "threepoint-studio-brand-identity",
     "service": "Architectural Brand Identity & Geometric Design System",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -594,7 +594,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-07",
     "sizeContext": "Tripartite Vector Monogram • Blueprint Grid • Stationery & Digital System • 10 Perspectives",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "3 Point Studio (@3point_studio / 3pointstudio.com)",
     "scale": "Comprehensive Architectural Studio Visual Identity & Environmental Collateral System",
     "medium": "Geometric Vector Monogram, Crimson Oxide (#8B2626) & Slate Charcoal (#222B35), Hot Foil Deboss & Safety Gear",
@@ -669,7 +669,7 @@ const KB_PROJECTS = [
   {
     "id": "etcam-creative-advertisement-media",
     "service": "Corporate Brand Identity, Stationery Architecture & Digital UI System",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -683,7 +683,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-07",
     "sizeContext": "Full Brand Architecture • Stationery Suite • Browser & 3D App Ecosystem • 6 Curated Perspectives",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "ET-CAM (Ethiopian Creative Advertisement Media / etcam.com.et)",
     "scale": "Comprehensive Brand Identity Architecture, Corporate Stationery Suite & Digital Media UI",
     "medium": "Interlocking Vector Monogram, Energetic Tangerine (#F15A24) & Deep Corporate Navy (#002B49), Blind Deboss & Spot UV Stock, Digital UI Ecosystem",
@@ -736,7 +736,7 @@ const KB_PROJECTS = [
   {
     "id": "roman-catering-brand-identity",
     "service": "Hospitality Brand Identity & Eco Packaging System",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -750,7 +750,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-07",
     "sizeContext": "Waiter + Mesob + R Monogram • Molded Fiber Packaging • Event Catering",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "Roman Catering & Hospitality Services",
     "scale": "Full Brand Architecture, Sustainable Food Packaging & Collateral Suite",
     "medium": "Synthesized Monogram, Amber Ochre (#F3A22D) & Deep Burgundy (#801414), Molded Fiber Boxes, Kraft Bags",
@@ -806,7 +806,7 @@ const KB_PROJECTS = [
   {
     "id": "worker-link-brand-identity",
     "service": "Brand Identity & Mobile UI Systems",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -867,7 +867,7 @@ const KB_PROJECTS = [
   {
     "id": "jordano-jemole-construction-identity",
     "service": "Corporate Brand Identity & Site Safety Graphics",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -880,7 +880,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-09",
     "sizeContext": "Full Scale Monolith Mark • Geometric Frame • High-Vis Gear • Hardhat",
-    "location": "Ethiopia (KB CREATIVE Commission)",
+    "location": "Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "Jordano Jemole Construction P.L.C",
     "scale": "Corporate Visual Identity Architecture & Civil Construction System",
     "medium": "Monoline Tectonic Geometry, Construction Amber (#F5A623) & Slate Charcoal (#3A3D40), Apparel & Field Gear",
@@ -927,7 +927,7 @@ const KB_PROJECTS = [
   {
     "id": "tilet-fashion-brand-identity",
     "service": "Haute Couture Brand Identity & Retail Packaging",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -987,7 +987,7 @@ const KB_PROJECTS = [
   {
     "id": "bego-meaza-media-identity",
     "service": "Broadcast Media Identity & Digital Systems",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1000,7 +1000,7 @@ const KB_PROJECTS = [
     "year": "2024",
     "gridRef": "MOD-11",
     "sizeContext": "Full Brand Architecture • Monogram Mark • Environmental Signage • App Icon",
-    "location": "Ethiopia (KB CREATIVE Commission)",
+    "location": "Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "Bego Meaza Media",
     "scale": "Complete Visual Brand Architecture & Multi-Platform Identity",
     "medium": "Geometric Logomark, Black × Red × White Palette, Signage Mockups, UI Application",
@@ -1043,7 +1043,7 @@ const KB_PROJECTS = [
   {
     "id": "mesob-meals-brand-identity",
     "service": "Culinary Brand Identity & Packaging Ecosystem",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1056,7 +1056,7 @@ const KB_PROJECTS = [
     "year": "2025",
     "gridRef": "MOD-12",
     "sizeContext": "Full Scale Cultural Mark • Eco Packaging • Courier Fleet Gear • Apparel",
-    "location": "Ethiopia (KB CREATIVE Commission)",
+    "location": "Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "Mesob Meals Food Delivery Service",
     "scale": "Comprehensive Hospitality & Delivery Visual Ecosystem",
     "medium": "Cultural Heritage Monogram, Emerald (#083B32) & Warm Ochre (#F4A71D) Palette, Food Packaging, Uniform Embroidery",
@@ -1103,7 +1103,7 @@ const KB_PROJECTS = [
   {
     "id": "danu-store-brand-identity",
     "service": "Retail Brand Identity & Environmental Storefront",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1164,7 +1164,7 @@ const KB_PROJECTS = [
   {
     "id": "almaz-jewellery-brand-identity",
     "service": "Haute Joaillerie & Luxury Brand Identity",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1178,7 +1178,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-14",
     "sizeContext": "Full Scale Solitaire Mark • Velvet Pouch • Boutiques • 24K Duplex Cards",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "Almaz Jewellery (አልማዝ ጌጣጌጥ) Haute Joaillerie",
     "scale": "Flagship Luxury Maison Brand Architecture & Packaging Ecosystem",
     "medium": "Solitaire Ring Monogram, Champagne Bronze (#E89258), Pure White (#FFFFFF) & Obsidian (#000000), Velvet & Gold Foil",
@@ -1225,7 +1225,7 @@ const KB_PROJECTS = [
   {
     "id": "dot-creative-agency-identity",
     "service": "Creative Agency & Brand Design Studio",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1239,7 +1239,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-15",
     "sizeContext": "Full Scale Monogram • Geometric Blueprint • Studio Apparel • Duplex Cards",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "DOT CREATIVE Design Agency",
     "scale": "Complete Visual Identity Architecture & Studio Collateral",
     "medium": "Geometric Monogram, Electric Cobalt (#3D48E0) & Platinum (#C4C7C9), Apparel & Acrylic Signage",
@@ -1282,7 +1282,7 @@ const KB_PROJECTS = [
   {
     "id": "dama-marketing-brand-identity",
     "service": "Corporate Marketing & Strategic Brand Architecture",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1296,7 +1296,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-16",
     "sizeContext": "Full Scale \"D\" Monogram • Executive Duplex Cards • Web Platform • Brand Collateral",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "Dama Marketing Corporate Agency",
     "scale": "Complete Corporate Identity System, Digital Web Interface & Executive Collateral",
     "medium": "Geometric Serif Monogram \"D\", Deep Pine (#122720) & Imperial Gold (#B6903F), Duplex Matte Cards, Ceramic & Environmental Merch",
@@ -1343,7 +1343,7 @@ const KB_PROJECTS = [
   {
     "id": "tinu-gifts-brand-identity",
     "service": "Artisanal Packaging Architecture & Brand Identity System",
-    "role": "Lead Brand Identity Designer & Creative Director (KB CREATIVE)",
+    "role": "Lead Brand Identity Designer & Creative Director (KALEEGZIABHER PORTIFOLIO)",
     "software": [
       "Adobe Illustrator",
       "Adobe Photoshop",
@@ -1357,7 +1357,7 @@ const KB_PROJECTS = [
     "year": "2026",
     "gridRef": "MOD-17",
     "sizeContext": "Full Scale Monogram • Braided Rope Bags • Cotton Tags • Duplex Cards",
-    "location": "Addis Ababa, Ethiopia (KB CREATIVE Commission)",
+    "location": "Addis Ababa, Ethiopia (KALEEGZIABHER PORTIFOLIO Commission)",
     "client": "TINU GIFTS Boutique Maison",
     "scale": "Boutique Packaging Suite, Retail Signage & Complete Visual Identity Architecture",
     "medium": "Architectural Gift Box Monogram, Warm Oat (#E9DCCC) & Deep Mocha (#6F6154), Bronze Foil Stamping, Textured Kraft & Cotton Stock",
@@ -1417,7 +1417,7 @@ const KB_PROJECT_AM = {
     title: "ሱራ ኤሌክትሮኒክስ (SURA Electronics)",
     practiceLabel: "የቴክኖሎጂ እና የኮርፖሬት ብራንድ መለያ ስርዓት",
     sizeContext: "ባለ 6-ማዕዘን የሃይል መብረቅ ሞኖግራም • ባለሁለት ቀለም የቢዝነስ ካርድ • የመስክ ቴክኒሻን ልብስ • 7 እይታዎች",
-    location: "አዲስ አበባ፣ ኢትዮጵያ (KB CREATIVE)",
+    location: "አዲስ አበባ፣ ኢትዮጵያ (KALEEGZIABHER PORTIFOLIO)",
     client: "ሱራ ኤሌክትሮኒክስ (suraelectronics.com)",
     scale: "አጠቃላይ የቴክኖሎጂ ሃርድዌር፣ አይኦቲ (IoT) ስማርት መሳሪያ እና የኮርፖሬት መለያ",
     medium: "ጂኦሜትሪክ ባለ 6-ማዕዘን ሞኖግራም፣ ኤሌክትሪክ ላይም (#CCFF00) እና ጥቁር ካርቦን (#000000)",
@@ -1451,7 +1451,7 @@ const KB_PROJECT_AM = {
     location: "ካራ፣ አዲስ አበባ | 250 ካሬ ሜትር ይዞታ",
     client: "የግል ቤተሰብ መኖሪያ ኮሚሽን",
     sizeContext: "ካራ፣ አዲስ አበባ | 250 ካሬ ሜትር ይዞታ • G+2+ቴራስ • 10 የተለያዩ እይታዎች እና የወለል ፕላኖች",
-    role: "ዋና አርክቴክቸራል ዲዛይነር እና 3D ቪዥዋላይዘር (ቃልእግዚአብሔር ፈቀደ • KB CREATIVE)",
+    role: "ዋና አርክቴክቸራል ዲዛይነር እና 3D ቪዥዋላይዘር (ቃልእግዚአብሔር ፈቀደ • KALEEGZIABHER PORTIFOLIO)",
     summary: "የቤተሰብ አኗኗርን፣ ግላዊነትን፣ የተፈጥሮ ብርሃንን፣ ንጹህ አየርን እና የተመቻቸ እንቅስቃሴን ሚዛናዊ በሆነ መንገድ ያቀናጀ ዘመናዊ የG+2 መኖሪያ ህንፃ።",
     description: "የቤተሰብ አኗኗርን፣ ግላዊነትን፣ የተፈጥሮ ብርሃንን፣ አየር ማናፈሻን፣ የውጪ መዝናኛ ቦታን እና የተሳለጠ እንቅስቃሴን ሚዛናዊ በሆነ መንገድ ያቀናጀ ዘመናዊ የG+2 ቤተሰብ መኖሪያ። ንድፉ ቤቱን የህዝብ፣ ከፊል-የግል፣ የግል እና የአገልግሎት መስጫ ክፍሎች በማለት ግልጽ በሆነ ደረጃ ያደራጃል፤ የቦታውን አቅጣጫ፣ የመሬቱን አቀማመጥ እና የከተማውን ከባቢ ያገናዝባል። ስራው በ10 አጠቃላይ እይታዎች እና ንድፎች የቀረበ ሲሆን፤ ከባህላዊ የቡና ማፍያ ጥግ ካላቸው የሳሎን ክፍሎች ጀምሮ እስከ ተቀደሰ የግል የጸሎት ቤት (ጸሎት ቤት)፣ ክፍት የኩሽና ደሴት፣ የዋና መኝታ ቤት እረፍት ክፍል፣ የስራ ቢሮ፣ በአረንጓዴ ያጌጠ የጣሪያ ቴራስ እና ዝርዝር የወለል ፕላኖችን ያካትታል።",
     challenge: "በተጨናነቀ የ250 ካሬ ሜትር ይዞታ ላይ የቤተሰብ መቀበያ፣ የግል መኝታዎች እና ልዩ የጸሎት ቤትን በደረጃ በማዋቀር የተሟላ የተፈጥሮ ብርሃንና ንጹህ አየር እንዲያገኙ ማድረግ።",
@@ -1474,7 +1474,7 @@ const KB_PROJECT_AM = {
     location: "ቦሌ ሚካኤል፣ አዲስ አበባ፣ ኢትዮጵያ",
     client: "አኪዩት ኢንጂነሪንግ",
     sizeContext: "22.6 ካሬ ሜትር (4.2m × 5.4m) • የብረት እና የእንጨት መከፋፈያ • ሁለት ዞኖች • ቦሌ ሚካኤል",
-    role: "ዋና የውስጥ አርክቴክት እና የቦታ ዲዛይነር (ቃልእግዚአብሔር ፈቀደ • KB CREATIVE)",
+    role: "ዋና የውስጥ አርክቴክት እና የቦታ ዲዛይነር (ቃልእግዚአብሔር ፈቀደ • KALEEGZIABHER PORTIFOLIO)",
     summary: "የ22.6 ካሬ ሜትር ጠባብ ቦታን ልዩ በሆነ የብረት እና የእንጨት መከፋፈያ አማካኝነት ወደ ሁለት ተግባራዊ ዞኖች (የስራ እና የደንበኛ መቀበያ) የለወጠ የውስጥ እድሳት።",
     description: "በቦሌ ሚካኤል አዲስ አበባ ለሚገኘው አኪዩት ኢንጂነሪንግ የተሰራ ከፍተኛ ጥራት ያለው የውስጥ እድሳት። በ22.6 ካሬ ሜትር (4.2m × 5.4m) ጠባብ ቦታ ውስጥ ክፍት ወለሉ በብልሃት ለሁለት ተከፍሏል፦ መደበኛ ያልሆነ የደንበኛ መቀበያ እና የውይይት ሳሎን፣ እንዲሁም የአመራር ስራ ጠረጴዛ። በብጁ የተሰራ የብረት እና የኦክ እንጨት መከፋፈያ ብርሃንን ሳያግድ የክፍሉን እንቅስቃሴ በማደራጀት እንደ ዋና መለያ ያገለግላል። የአመራር ጠረጴዛው ጀርባ የበራ የአኪዩት ኢንጂነሪንግ የ3D ሎጎ የተገጠመለት የካላካታ እብነ-በረድ ግድግዳ እና የተንጠለጠሉ ክብ የLED መብራቶች አሉት።",
     challenge: "በ22.6 ካሬ ሜትር ጠባብ ክፍል ውስጥ የስራ ጠረጴዛን፣ የደንበኞች መወያያ ቦታን እና እቃ ማስቀመጫዎችን ያለመጨናነቅና ክፍት ስሜትን ጠብቆ ማደራጀት።",
@@ -1493,7 +1493,7 @@ const KB_PROJECT_AM = {
     location: "ጉብሬ ከተማ፣ ጉራጌ ዞን፣ ኢትዮጵያ",
     client: "የንግድ እና የመኖሪያ ህብረት ስራ ማህበር",
     sizeContext: "1,450 ካሬ ሜትር ይዞታ • G+6 ሁለገብ ህንፃ • የሜና ሞል አትሪየም",
-    role: "አርክቴክቸራል ዲዛይነር (ቃልእግዚአብሔር ፈቀደ • KB CREATIVE)",
+    role: "አርክቴክቸራል ዲዛይነር (ቃልእግዚአብሔር ፈቀደ • KALEEGZIABHER PORTIFOLIO)",
     summary: "ለጉብሬ ከተማ የንግድ ማዕከልነትን እና ዘመናዊ አኗኗርን የሚያስተዋውቅ፣ የገበያ ማዕከልና መኖሪያ ቤቶችን ያካተተ ሁለገብ ህንፃ።",
     description: "በጉብሬ ከተማ እምብርት የሚገኝ የንግድ እና የመኖሪያ ህንፃ ፕሮጀክት። ህንፃው በመሬት እና በመጀመሪያ ፎቆች ላይ ሰፊ የሜና ሞል የገበያ ማዕከል፣ በመካከለኛ ፎቆች ላይ ዘመናዊ የቢሮ ክፍሎች፣ እንዲሁም በከፍተኛ ፎቆች ላይ የተፈጥሮ ብርሃን የሚያገኙ የግል መኖሪያ ቤቶችን ያካትታል።",
     challenge: "የህዝብ ገበያ አዳራሾችን፣ የቢሮዎችን እንቅስቃሴ እና የመኖሪያ ቤቶችን ግላዊነት በአንድ ህንፃ ውስጥ ያለመተፋፈግ ማቀናጀት።",
@@ -1563,7 +1563,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ወርከር ሊንክ ቴክኖሎጂስ",
     sizeContext: "ዲጂታል መድረክ • የሞባይል UI/UX • የብራንድ መመሪያ ስርዓት",
-    role: "የብራንድ እና የUI ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ እና የUI ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "የሙያተኞችን እና ቀጣሪዎችን ግንኙነት የሚያሳልጥ የዲጂታል መድረክ ብራንድ መለያ፣ ሎጎ እና የተጠቃሚ ገጽታ (UI)።",
     description: "ለወርከር ሊንክ የተሰራ የተሟላ የብራንድ ማንነት። የሞባይል አፕሊኬሽን ዲዛይን፣ የድረ-ገጽ በይነገጽ እና የዲጂታል ግብይት ሰነዶችን ያጠቃልላል።",
     challenge: "አስተማማኝ፣ ሙያዊ እና በቀላሉ የሚታወስ የቴክኖሎጂ ብራንድ መለያ መፍጠር።",
@@ -1580,7 +1580,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ጆርዳኖ ጀሞሌ ኮንስትራክሽን ኃ/የተ/የግ/ማ",
     sizeContext: "የኮርፖሬት መለያ • የግንባታ ስራ ተቋራጭ • ሙሉ የብራንድ ማንነት",
-    role: "የብራንድ መለያ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ መለያ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "ለግንባታ ስራ ተቋራጭ ድርጅት ጥንካሬን እና ሙያዊ አስተማማኝነትን የሚያንፀባርቅ የኮርፖሬት መለያ ስርዓት።",
     description: "ለጆርዳኖ ጀሞሌ ኮንስትራክሽን የተዘጋጀ ሙሉ የብራንድ ማንነት። የስራ ቦታ ማስታወቂያዎች፣ ሰነዶች እና የተሽከርካሪ ብራንዲንግን ያጠቃልላል።",
     challenge: "በግንባታ ኢንዱስትሪ ውስጥ ጎልቶ የሚታይና የኩባንያውን ምህንድስና ጥራት የሚገልጽ ሎጎ ማበጀት።",
@@ -1597,7 +1597,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ጥለት ፋሽን ዲዛይን",
     sizeContext: "የቅንጦት ባህላዊ ፋሽን • የማሸጊያ ንድፍ • የልብስ መለያ ታጎች",
-    role: "የብራንድ መለያ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ መለያ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "የኢትዮጵያን ባህላዊ ጥልፍ ጥበብ ከዘመናዊ ፋሽን ጋር የሚያዋህድ የልብስ ስፌት ብራንድ መለያ እና ማሸጊያ።",
     description: "ለጥለት ፋሽን የተዘጋጀ ልዩ የብራንድ መለያ። የልብስ መለያ ታጎች፣ የስጦታ ቦርሳዎች እና የማህበራዊ ሚዲያ ገጾችን ያካተተ ነው።",
     challenge: "ባህላዊ የጥለት ቅጦችን ወደ ዘመናዊ አነስተኛ (minimalist) የብራንድ ቅርጽ መቀየር።",
@@ -1614,7 +1614,7 @@ const KB_PROJECT_AM = {
     location: "ኢትዮጵያ",
     client: "በጎ መዓዛ ሚዲያ ኔትወርክ",
     sizeContext: "ዲጂታል ሚዲያ • የቴሌቪዥን ግራፊክስ • የማህበራዊ ገጾች መለያ",
-    role: "የፈጠራ ዲዛይነር (KB CREATIVE)",
+    role: "የፈጠራ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "መልካም ዜናዎችን፣ ባህልን እና ማህበራዊ እሴቶችን ለህዝብ የሚያደርስ የመገናኛ ብዙኃን ብራንድ መለያ።",
     description: "ለበጎ መዓዛ ሚዲያ የተሰራ የተሟላ ዲጂታል ብራንድ። የቪዲዮ መግቢያ አኒሜሽን፣ የዜና ባነሮች እና የኦንላይን መለያዎችን ያካትታል።",
     challenge: "ተዓማኒነትን፣ ሰላምን እና ተስፋን በአንድ እይታ የሚገልጽ የሚዲያ ሎጎ መቅረጽ።",
@@ -1631,7 +1631,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "መሶብ ሚልስ ፈጣን ምግብ",
     sizeContext: "የፈጣን ምግብ መስተንግዶ • የማሸጊያ ሳጥኖች • የሜኑ ዲዛይን",
-    role: "የብራንድ መለያ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ መለያ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "የኢትዮጵያን ባህላዊ የመሶብ መስተንግዶ ለዘመናዊ ፈጣን ምግብ አቅርቦት የሚያስተዋውቅ የምግብ ቤት መለያ።",
     description: "ለመሶብ ሚልስ የተሰራ የተሟላ የምግብ ቤት ብራንድ። የሜኑ ካርዶች፣ የማሸጊያ ሳጥኖች እና የሰራተኞች ዩኒፎርም መለያዎችን ያጠቃልላል።",
     challenge: "የመሶብን ባህላዊ ቅርጽ ወደ ፈጣንና ማራኪ ዘመናዊ የምግብ መለያ መቀየር።",
@@ -1648,7 +1648,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ዳኑ ስቶር ኃ/የተ/የግ/ማ",
     sizeContext: "የችርቻሮ መደብር • የመደብር ሰሌዳ • የሸቀጦች ማሸጊያ",
-    role: "የብራንድ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "ለዘመናዊ የችርቻሮ መደብር ንቁ፣ ወጣት ተኮር እና ተደራሽ የሆነ የንግድ መለያ ስርዓት።",
     description: "ለዳኑ ስቶር የተሰራ የንግድ መለያ። የመደብር ቦርድ፣ የዋጋ መለጠፊያዎች እና የግብይት ቦርሳዎችን ያካተተ ነው።",
     challenge: "በመደብር ውስጥ እና በኦንላይን ሽያጭ በቀላሉ የሚለይ ተለዋዋጭ ሎጎ መፍጠር።",
@@ -1665,7 +1665,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "አልማዝ ጌጣጌጥ እና አልማዝ አውደ ጥናት",
     sizeContext: "የቅንጦት ጌጣጌጥ • የወርቅ ሳጥኖች • የደህንነት ሰርተፊኬት",
-    role: "የብራንድ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "የወርቅ እና አልማዝ ጌጣጌጦችን ክብር እና ውበት የሚያንፀባርቅ የከፍተኛ ደረጃ መለያ።",
     description: "ለአልማዝ ጌጣጌጥ የተሰራ የተሟላ የብራንድ ስርዓት። የጌጣጌጥ ሳጥኖች፣ የዋስትና ሰርተፊኬቶች እና ልዩ የስጦታ መጠቅለያዎችን ያካትታል።",
     challenge: "የረቀቀ ውበትን፣ ጥንቃቄን እና የቅንጦት ስሜትን በአነስተኛ መስመሮች መግለጽ።",
@@ -1682,7 +1682,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ዶት ክሪኤቲቭ ስቱዲዮ",
     sizeContext: "የፈጠራ ስቱዲዮ • የኮርፖሬት መለያ • የፖርትፎሊዮ ሰነዶች",
-    role: "የፈጠራ ምሪት እና ዲዛይን (KB CREATIVE)",
+    role: "የፈጠራ ምሪት እና ዲዛይን (KALEEGZIABHER PORTIFOLIO)",
     summary: "አነስተኛ ቅርፅ ያለው፣ የሃሳብ መነሻ ነጥብን የሚያሳይ ለዲጂታል ፈጠራ ስቱዲዮ የተሰራ መለያ።",
     description: "ለዶት ክሪኤቲቭ የተሰራ ሙሉ የብራንድ መለያ። ፖርትፎሊዮ ሰነዶች፣ ድረ-ገጽ እና የዲጂታል ካርዶችን ያጠቃልላል።",
     challenge: "ከፍተኛ የፈጠራ ነፃነትን እና ትክክለኛነትን የሚያሳይ ዘመናዊ አርማ ማበጀት።",
@@ -1699,7 +1699,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ዳማ ማርኬቲንግ እና ኮሙዩኒኬሽን",
     sizeContext: "የግብይት ኤጀንሲ • የስትራቴጂ ሪፖርቶች • የዲጂታል ማስታወቂያዎች",
-    role: "የብራንድ መለያ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ መለያ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "የንግድ ድርጅቶችን እድገትና የገበያ ተደራሽነት የሚያሳልጥ የማርኬቲንግ ኤጀንሲ መለያ።",
     description: "ለዳማ ማርኬቲንግ የተዘጋጀ የንግድ መለያ። የግብይት ሰነዶች፣ የሪፖርት አቀራረቦች እና ዲጂታል አርማዎችን ያካትታል።",
     challenge: "የስትራቴጂክ አስተሳሰብንና የንግድ እንቅስቃሴን በአንድ እይታ መግለጽ።",
@@ -1716,7 +1716,7 @@ const KB_PROJECT_AM = {
     location: "አዲስ አበባ፣ ኢትዮጵያ",
     client: "ቲኑ ጊፍትስ እና ቡቲክ",
     sizeContext: "የስጦታ መደብር • ልዩ ማሸጊያዎች • የሪቫን ታጎች",
-    role: "የብራንድ ዲዛይነር (KB CREATIVE)",
+    role: "የብራንድ ዲዛይነር (KALEEGZIABHER PORTIFOLIO)",
     summary: "ለወዳጅ ዘመድ የሚሰጡ ልዩ ስጦታዎችን እና የእጅ ስራዎችን የሚያቀርብ መደብር ማራኪ መለያ።",
     description: "ለቲኑ ጊፍትስ የተሰራ የተሟላ የስጦታ መደብር ብራንድ። የስጦታ ካርዶች፣ የማሸጊያ ሪቫኖች እና ፌስቲቫል ባነሮችን ያጠቃልላል።",
     challenge: "የፍቅርን፣ የደስታን እና የስጦታን ሞቅታ የሚያስተላልፍ ተግባቢ ሎጎ መፍጠር።",
@@ -1730,10 +1730,10 @@ const KB_PROJECT_AM = {
   "threepoint-studio-brand-identity": {
     title: "3 ፖይንት ስቱዲዮ (3 Point Studio)",
     service: "የአርክቴክቸር ብራንድ መለያ እና የጂኦሜትሪክ ዲዛይን ስርዓት",
-    location: "አዲስ አበባ፣ ኢትዮጵያ (የKB CREATIVE ስራ)",
+    location: "አዲስ አበባ፣ ኢትዮጵያ (የKALEEGZIABHER PORTIFOLIO ስራ)",
     client: "3 ፖይንት ስቱዲዮ (@3point_studio / 3pointstudio.com)",
     sizeContext: "የአርክቴክቸር ብራንድ ማንነት • የብሉፕሪንት ግሪድ • የቢሮ ሰነዶች • ዲጂታል UI እና ሳይት አልባሳት • 10 የተመረጡ እይታዎች",
-    role: "ዋና የብራንድ ዲዛይነር እና የፈጠራ ዳይሬክተር (ቃልእግዚአብሔር ፈቀደ • KB CREATIVE)",
+    role: "ዋና የብራንድ ዲዛይነር እና የፈጠራ ዳይሬክተር (ቃልእግዚአብሔር ፈቀደ • KALEEGZIABHER PORTIFOLIO)",
     summary: "የሶስት መስራቾችን ትስስር እና የሶስት-ነጥብ ፐርስፔክቲቭ የአርክቴክቸር ንድፍ ፍልስፍናን ያዋሃደ ዘመናዊ የስቱዲዮ ብራንድ መለያ።",
     description: "3 ፖይንት ስቱዲዮ በአዲስ አበባ፣ ኢትዮጵያ የሚገኝ በአርክቴክቸር ንድፍ፣ 3D ቪዥዋላይዜሽን፣ የውስጥ ዲዛይን እና የግንባታ ሰነዶች ዝግጅት ላይ የተሰማራ ተቋም ነው። የብራንዱ መለያ ሁለት ዋና ዋና ፅንሰ ሀሳቦችን ያዋህዳል፡- የሶስቱን መስራቾች ትብብር እና በአርክቴክቸር ንድፍ ውስጥ ያለውን የ3-ነጥብ ፐርስፔክቲቭ ህግ። ይህ ስራ የጂኦሜትሪክ ግሪድ ንድፍን፣ ግዙፍ የኦሌድ ስቱዲዮ ቶተም ማሳያን፣ የተሟላ የቢሮ ሰነዶችንና ማህተምን፣ የአመራር መለያ ባጆችን፣ የዲጂታል ሞባይል UI፣ የግንባታ ሳይት የደህንነት ቆቦችን ('Three Points Endless Possibilities') እና የዘመናዊ ህንፃ ፊት ለፊት የመለያ ሰሌዳዎችን ያካትታል።",
     challenge: "የአርክቴክቸርን ቴክኒካል ጥንቃቄ ከሶስት መስራቾች ወዳጅነት ጋር በማጣመር በማንኛውም የህትመት፣ የዲጂታል እና የግንባታ ሳይት እቃዎች ላይ ግልጽ የሆነ ተጽዕኖ ፈጣሪ ሎጎ ማዘጋጀት።",
@@ -1754,10 +1754,10 @@ const KB_PROJECT_AM = {
   "etcam-creative-advertisement-media": {
     title: "ኢቲ-ካም (ET-CAM) — የፈጠራ ማስታወቂያ እና ሚዲያ",
     service: "የኮርፖሬት ብራንድ መለያ፣ የህትመት ሰነዶች እና የዲጂታል UI ስርዓት",
-    location: "አዲስ አበባ፣ ኢትዮጵያ (የKB CREATIVE ስራ)",
+    location: "አዲስ አበባ፣ ኢትዮጵያ (የKALEEGZIABHER PORTIFOLIO ስራ)",
     client: "ኢቲ-ካም (Ethiopian Creative Advertisement Media / etcam.com.et)",
     sizeContext: "የተሟላ የብራንድ ማንነት • የቢሮ የህትመት ሰነዶች • ብሮውዘር እና 3D አፕሊኬሽን • 6 የተመረጡ እይታዎች",
-    role: "ዋና የብራንድ ዲዛይነር እና የፈጠራ ዳይሬክተር (ቃልእግዚአብሔር ፈቀደ • KB CREATIVE)",
+    role: "ዋና የብራንድ ዲዛይነር እና የፈጠራ ዳይሬክተር (ቃልእግዚአብሔር ፈቀደ • KALEEGZIABHER PORTIFOLIO)",
     summary: "ተለዋዋጭ የኮርፖሬት ብራንድ ማንነት እና ዲጂታል የሚዲያ ስነ-ምህዳር፤ ደማቅ ጂኦሜትሪክ ሞኖግራምን ከተሟላ የህትመት እና የዲጂታል መተግበሪያዎች ጋር ያቀናጀ።",
     description: "ኢቲ-ካም (የኢትዮጵያ የፈጠራ ማስታወቂያ እና ሚዲያ) በአዲስ አበባ የተመሰረተ ዘመናዊ የፈጠራ ኮሙኒኬሽን እና የማስታወቂያ ድርጅት ነው። የብራንድ መለያው የሰው ልጅን የፈጠራ አስተሳሰብ ከሚዲያ ቴክኖሎጂ ጋር በሚያስተሳስር አስደናቂ የተጣመረ ሎጎ ተቀርጿል፤ በብርቱካናማ እና ጥቁር ሰማያዊ ቀለማት የተዋቀረ። ይህ የተሟላ የብራንድ ስራ ይፋዊ የደብዳቤ ራስጌዎችን፣ የንግድ ካርዶችን፣ የፖስታ ንድፎችን እና የብዕር ማስቀመጫዎችን እንዲሁም በድረ-ገጽ እና በሞባይል አፕሊኬሽን ላይ የሚታዩ 3D ዲጂታል ምልክቶችን ያካትታል።",
     challenge: "ለማስታወቂያ እና ሚዲያ ተቋም በህትመትም ሆነ በዲጂታል ሚዲያ (እንደ ብሮውዘር ታብ እና አፕሊኬሽን አይከን) ወዲያውኑ የሚታወቅ እና ከፍተኛ ተጽዕኖ የሚፈጥር የብራንድ ማንነት መፍጠር።",
@@ -1776,10 +1776,10 @@ const KB_PROJECT_AM = {
   "roman-catering-brand-identity": {
     title: "ሮማን ኬተሪንግ",
     service: "የኬተሪንግ እና የሆስፒታሊቲ ብራንድ መለያ",
-    location: "አዲስ አበባ፣ ኢትዮጵያ (የKB CREATIVE ስራ)",
+    location: "አዲስ አበባ፣ ኢትዮጵያ (የKALEEGZIABHER PORTIFOLIO ስራ)",
     client: "ሮማን ኬተሪንግ እና የዝግጅት አዘጋጅ አገልግሎት",
     sizeContext: "የአስተናጋጅ + የመሶብ + የR ሞኖግራም • ዘመናዊ የምግብ ማሸጊያዎች • የዝግጅት አቅርቦት",
-    role: "የብራንድ ዲዛይነር እና የፈጠራ ዳይሬክተር (KB CREATIVE)",
+    role: "የብራንድ ዲዛይነር እና የፈጠራ ዳይሬክተር (KALEEGZIABHER PORTIFOLIO)",
     summary: "የኢትዮጵያን ባህላዊ መስተንግዶ እና ዘመናዊ የኬተሪንግ አገልግሎትን ያጣመረ የላቀ የብራንድ መለያ ስርዓት።",
     description: "ለሮማን ኬተሪንግ የተሰራ የተሟላ የብራንድ መለያ ስርዓት። ሎጎው ሶስት ዋና ዋና ፅንሰ ሀሳቦችን በጂኦሜትሪክ ጥበብ ያዋህዳል፡- አስተናጋጅ በስራ ላይ፣ ባህላዊው የኢትዮጵያ መሶብ እና የእንግሊዝኛው ፊደል 'R'። ስራው ለአካባቢ ተስማሚ የሆኑ የምግብ ማሸጊያዎችን፣ የዝግጅት ማቅረቢያ ሳጥኖችን፣ የማሸጊያ ሪባኖችን እና የሰራተኞች መለያዎችን ያካትታል።",
     challenge: "የባህላዊ መሶብን ሞቃት ገጽታ ከዘመናዊ የሆቴልና የዝግጅት ኬተሪንግ ደረጃ ጋር በማጣመር ቀላልና ተወዳጅ ሎጎ መፍጠር።",
@@ -1869,7 +1869,7 @@ const KB_I18N = {
     nav_contact: "CONTACT",
     cta_initiate: "Initiate Collaboration",
     menu_label: "MENU",
-    menu_header: "KB CREATIVE // MENU",
+    menu_header: "KALEEGZIABHER PORTIFOLIO // MENU",
     
     // Mobile Drawer
     mob_sub_about: "Studio Direction & Spatial Pedagogy",
@@ -1879,12 +1879,12 @@ const KB_I18N = {
     mob_sub_contact: "Direct Telegram, Phone & Proposal",
     mob_cv_btn: "Download CV / Portfolio PDF [7.4 MB]",
     mob_telegram_cta: "Initiate Collaboration (Telegram) ↗",
-    mob_footnote: "KB CREATIVE • SPATIAL ARCHITECTURE & BRAND IDENTITY",
+    mob_footnote: "KALEEGZIABHER PORTIFOLIO • SPATIAL ARCHITECTURE & BRAND IDENTITY",
     
     // Hero Section
-    hero_tag: `<span>● SPATIAL ARCHITECTURE</span><span>•</span><span>3D VISUALIZATION</span><span>•</span><span>KB CREATIVE</span>`,
-    hero_title: `Hi, I'm <span class="highlight-yellow">Kaleegziabher Fekede</span> <span class="block outline-text">(KB CREATIVE).</span>`,
-    hero_bio: `<strong>Architectural Designer &amp; Creative Director</strong> leading <strong>KB CREATIVE</strong>. Developing spatial architecture, photorealistic 3D visualization, and brand identity systems from Addis Ababa and Wolkite, Ethiopia to clients worldwide.`,
+    hero_tag: `<span>● SPATIAL ARCHITECTURE</span><span>•</span><span>3D VISUALIZATION</span><span>•</span><span>KALEEGZIABHER PORTIFOLIO</span>`,
+    hero_title: `Hi, I'm <span class="highlight-yellow">Kaleegziabher Fekede</span> <span class="block outline-text">(KALEEGZIABHER PORTIFOLIO).</span>`,
+    hero_bio: `<strong>Architectural Designer &amp; Creative Director</strong> leading <strong>KALEEGZIABHER PORTIFOLIO</strong>. Developing spatial architecture, photorealistic 3D visualization, and brand identity systems from Addis Ababa and Wolkite, Ethiopia to clients worldwide.`,
     avail_tag: "CURRENT AVAILABILITY // 2026 COMMISSIONS",
     avail_body: `Available for select 2026 client commissions: residential villas, interior spaces, photorealistic CGI, and full brand identity packages.`,
     hero_cv: "Download Portfolio PDF",
@@ -1919,7 +1919,7 @@ const KB_I18N = {
     skills_desc: "A rigorous cross-disciplinary synthesis of spatial precision, monolithic visual brand architecture, high-fidelity 3D visualization, and multilingual execution.",
     academic_tag: "ACADEMIC PROFILE & STUDIO PEDAGOGY",
     academic_title: "Architecture & Environmental Design Candidate — Wolkite University",
-    academic_desc: "Synthesizing university studio research in bioclimatic spatial design, structural detailing, and BIM documentation with active commercial design commissions under <strong>KB CREATIVE</strong>.",
+    academic_desc: "Synthesizing university studio research in bioclimatic spatial design, structural detailing, and BIM documentation with active commercial design commissions under <strong>KALEEGZIABHER PORTIFOLIO</strong>.",
     academic_badge: "CLASS OF 2026 // B.SC. CANDIDATE",
     discipline_arch_tag: "01 // SPATIAL ARCHITECTURE",
     discipline_arch_title: "Architecture",
@@ -1938,48 +1938,31 @@ const KB_I18N = {
 
     // Section 03: Studio Profile & About
     about_super: "ABOUT THE STUDIO",
-    about_lead: `KB CREATIVE is an independent architecture and visual-design studio led by <span class="highlight-yellow uppercase-name">KALEEGZIABHER FEKEDE</span>.`,
+    about_lead: `KALEEGZIABHER PORTIFOLIO is an independent architecture and visual-design studio led by <span class="highlight-yellow uppercase-name">KALEEGZIABHER FEKEDE</span>.`,
     about_p1: "We develop spatial concepts, 3D visualizations, and cohesive brand identity systems for clients across Ethiopia and worldwide. Our approach combines practical architectural thinking, clear visual communication, and detail driven creative direction.",
     about_p2: "From residential and interior design to cinematic visualization and corporate identity, every project is developed to be purposeful, refined, and ready to communicate its value.",
     about_location: "Based in Addis Ababa and Wolkite, Ethiopia • Available for selected local and remote commissions.",
-
-    // FAQ Section
-    faq_super: "CLARIFICATIONS & PROCESS",
-    faq_title: "Frequently Asked Questions",
-    faq_desc: "Essential clarifications on architectural commissions, cinematic 3D visualization workflows, technical deliverables, and bespoke brand identity design with KB CREATIVE.",
-    faq_q1: "What architectural and design services does KB CREATIVE provide?",
-    faq_a1: "We specialize in three integrated disciplines: (1) <strong>Spatial Architecture</strong> for residential villas (such as the Kara G+2 Residence), interior workplace renovations (Acute Engineering), and commercial mixed-use concourses (MENA MALL); (2) <strong>Cinematic 3D Visualization</strong> featuring photorealistic atmospheric daylight simulations, materiality texturing, and BIM documentation in Autodesk Revit &amp; D5 Render; and (3) <strong>Corporate Brand Identity Systems</strong> covering logomarks, typography, and packaging architecture.",
-    faq_q2: "How does the project design workflow proceed from concept to final delivery?",
-    faq_a2: "Every project follows an architectural 4-stage methodology: (1) <strong>Brief &amp; Site Analysis</strong>: clarifying programmatic requirements, plot dimensions, slope, and solar angles; (2) <strong>Spatial Massing &amp; Circulation Zoning</strong>: structural grid layout and functional space hierarchy; (3) <strong>Photorealistic 3D Simulation</strong>: exploring lighting conditions, materials, and camera perspectives for client alignment; and (4) <strong>Technical Working Drawings</strong>: dimensioned architectural plans, sections, joinery specifications, and high-resolution marketing visuals.",
-    faq_q3: "What files or information are needed to start a 3D visualization project?",
-    faq_a3: "To initiate a 3D visualization commission, you can provide CAD files (.dwg), 3D models (Revit, Rhino, SketchUp, or Blender), architectural PDF drawings, or even hand-sketched floor plans with dimensions. Providing reference imagery, landscape context, or preferred material palettes accelerates the lighting and texturing phase.",
-    faq_q4: "Do you accept remote and international commissions outside Ethiopia?",
-    faq_a4: "Yes. While based between Wolkite University and Addis Ababa, Ethiopia, KB CREATIVE actively collaborates with international developers, architects, and private clients worldwide. Digital collaboration is conducted seamlessly via Telegram (<a href=\"https://t.me/Kalegzi_7\" target=\"_blank\" rel=\"noopener\" class=\"faq-inline-link\">@Kalegzi_7</a>), email, Google Meet, and secure cloud storage.",
-    faq_q5: "What is the typical turnaround timeline for deliverables?",
-    faq_a5: "Turnaround timelines are calibrated to scope: high-fidelity 3D renderings (3–5 perspectives) are typically delivered within <strong>3 to 7 business days</strong>. Comprehensive residential concepts, interior spatial renovation designs, or corporate brand identity suites range between <strong>1 to 3 weeks</strong> with structured milestone check-ins.",
-    faq_q6: "Can I commission a unified Spatial Architecture and Brand Identity package?",
-    faq_a6: "Yes. A core strength of KB CREATIVE is the cross-disciplinary union of spatial architecture and corporate visual identity. For commercial developments, retail malls (e.g., MENA MALL), and corporate offices (Acute Engineering), we design the architectural spaces alongside the 3D illuminated exterior storefront signage, interior wayfinding graphics, and company branding collateral.",
 
     // Contact Section
     chap_04: "DIALOGUE & COMMISSION INQUIRY",
     contact_super: "Direct Collaboration",
     contact_hero_title: `Let's Build Something <span style="color: var(--brand-yellow);">Remarkable</span> Together.`,
     contact_status: "CURRENT STATUS: AVAILABLE FOR ARCHITECTURE, 3D VISUALIZATION & BRAND COMMISSIONS",
-    contact_intro: `Principal designer and architectural director at <strong>KB CREATIVE</strong>. Available for spatial architectural concepts, residential and interior renovations, photorealistic 3D visualization, or bespoke brand identity systems across Ethiopia and remote worldwide.`,
+    contact_intro: `Principal designer and architectural director at <strong>KALEEGZIABHER PORTIFOLIO</strong>. Available for spatial architectural concepts, residential and interior renovations, photorealistic 3D visualization, or bespoke brand identity systems across Ethiopia and remote worldwide.`,
     contact_cv_title: "Download CV / Portfolio PDF",
     contact_cv_meta: "2026 Comprehensive Archive • Architecture & Brand Systems [7.4 MB]",
     inquiry_name_label: "Your Full Name",
     inquiry_email_label: "Email Address",
     inquiry_service_label: "Project Scope Required",
     inquiry_brief_label: "Project Brief & Site Details",
-    inquiry_submit: "Transmit Proposal To KB CREATIVE →",
+    inquiry_submit: "Transmit Proposal To KALEEGZIABHER PORTIFOLIO →",
     empty_void_tag: "00 // VOID SPECIFICATION",
     empty_void_title: "No projects match the selected filter combination",
     empty_void_desc: "Clear your sub-category selection or switch practice typologies to explore all 18 curated projects.",
     empty_reset_btn: "Reset Filters (Show All 18 Projects) →",
     mob_lang_label: "LANG:",
     mob_theme_label: "THEME:",
-    footer_rights: "© 2026 KB CREATIVE. All rights reserved.",
+    footer_rights: "© 2026 KALEEGZIABHER PORTIFOLIO. All rights reserved.",
     skill_arch_1: "Spatial Design",
     skill_arch_2: "Bioclimatic Planning",
     skill_arch_3: "Working Drawings",
@@ -2017,7 +2000,7 @@ const KB_I18N = {
     nav_contact: "አግኙን",
     cta_initiate: "አብረን እንስራ",
     menu_label: "ማውጫ",
-    menu_header: "KB CREATIVE // ማውጫ",
+    menu_header: "KALEEGZIABHER PORTIFOLIO // ማውጫ",
     
     // Mobile Drawer
     mob_sub_about: "የስራ ፍልስፍና እና የስቱዲዮ መረጃ",
@@ -2031,8 +2014,8 @@ const KB_I18N = {
     
     // Hero Section
     hero_tag: `<span>● የቦታ አርክቴክቸር</span><span>•</span><span>3D ቪዥዋላይዜሽን</span><span>•</span><span>ኬቢ ክሪኤቲቭ</span>`,
-    hero_title: `ሰላም፣ እኔ <span class="highlight-yellow">ቃልእግዚአብሔር ፈቀደ</span> <span class="block outline-text">(KB CREATIVE) ነኝ።</span>`,
-    hero_bio: `የ<strong>አርክቴክቸር ዲዛይነር እና የፈጠራ ዳይሬክተር</strong> የ<strong>KB CREATIVE</strong> መሪ። በአዲስ አበባ እና ወልቂጤ፣ ኢትዮጵያ በመሆን አለምአቀፍ የቦታ ህንፃ ንድፍ፣ 3D ቪዥዋላይዜሽን እና የብራንድ መለያዎችን እሰራለሁ።`,
+    hero_title: `ሰላም፣ እኔ <span class="highlight-yellow">ቃልእግዚአብሔር ፈቀደ</span> <span class="block outline-text">(KALEEGZIABHER PORTIFOLIO) ነኝ።</span>`,
+    hero_bio: `የ<strong>አርክቴክቸር ዲዛይነር እና የፈጠራ ዳይሬክተር</strong> የ<strong>KALEEGZIABHER PORTIFOLIO</strong> መሪ። በአዲስ አበባ እና ወልቂጤ፣ ኢትዮጵያ በመሆን አለምአቀፍ የቦታ ህንፃ ንድፍ፣ 3D ቪዥዋላይዜሽን እና የብራንድ መለያዎችን እሰራለሁ።`,
     avail_tag: "የስራ ዝግጁነት // የ2026 ስራዎች",
     avail_body: `ለ2026 የተመረጡ ስራዎች ክፍት ነኝ፦ የመኖሪያ ቪላዎች፣ የውስጥ እድሳት፣ 3D ቪዥዋላይዜሽን እና የተሟላ የብራንድ መለያ ዲዛይን።`,
     hero_cv: "ፖርትፎሊዮ ያውርዱ",
@@ -2067,7 +2050,7 @@ const KB_I18N = {
     skills_desc: "የቦታ ጥንቃቄ፣ የብራንድ ዲዛይን፣ ከፍተኛ ጥራት ያለው 3D ቪዥዋላይዜሽን እና የባለብዙ ቋንቋ ቅንጅት።",
     academic_tag: "የትምህርት መረጃ እና የስቱዲዮ ልምምድ",
     academic_title: "የአርክቴክቸር እና የአካባቢ ንድፍ እጩ — ወልቂጤ ዩኒቨርሲቲ",
-    academic_desc: "በባዮክላይማቲክ የቦታ ንድፍ፣ በመዋቅር ዝርዝር እና በBIM ሰነዶች ላይ ያተኮረ ዩኒቨርሲቲ ምርምርን ከ<strong>KB CREATIVE</strong> ተግባራዊ ስራዎች ጋር ማስተሳሰር።",
+    academic_desc: "በባዮክላይማቲክ የቦታ ንድፍ፣ በመዋቅር ዝርዝር እና በBIM ሰነዶች ላይ ያተኮረ ዩኒቨርሲቲ ምርምርን ከ<strong>KALEEGZIABHER PORTIFOLIO</strong> ተግባራዊ ስራዎች ጋር ማስተሳሰር።",
     academic_badge: "የ2026 ተመራቂ // የአርክቴክቸር እጩ",
     discipline_arch_tag: "01 // ህንፃ እና የቦታ ንድፍ",
     discipline_arch_title: "አርክቴክቸር",
@@ -2086,48 +2069,31 @@ const KB_I18N = {
 
     // Section 03: Studio Profile & About
     about_super: "ስለ ስቱዲዮው",
-    about_lead: `KB CREATIVE በ<span class="highlight-yellow uppercase-name">ቃለእግዚአብሔር ፈቀደ</span> የሚመራ ራሱን የቻለ የአርክቴክቸር እና የቪዥዋል ዲዛይን ስቱዲዮ ነው።`,
+    about_lead: `KALEEGZIABHER PORTIFOLIO በ<span class="highlight-yellow uppercase-name">ቃለእግዚአብሔር ፈቀደ</span> የሚመራ ራሱን የቻለ የአርክቴክቸር እና የቪዥዋል ዲዛይን ስቱዲዮ ነው።`,
     about_p1: "በኢትዮጵያ እና በዓለም ዙሪያ ላሉ ደንበኞች የቦታ ፅንሰ-ሀሳቦችን፣ 3D ቪዥዋላይዜሽን እና የተቀናጁ የብራንድ መለያ ስርዓቶችን እናዘጋጃለን። አካሄዳችን ተግባራዊ የስነ-ህንፃ አስተሳሰብን፣ ግልጽ የእይታ ተግባቦትን እና በዝርዝር ላይ ያተኮረ የፈጠራ ምሪትን ያጣምራል።",
     about_p2: "ከመኖሪያ እና የውስጥ ዲዛይን እስከ ሲኒማቲክ ቪዥዋላይዜሽን እና የድርጅት መለያ ማንነት ድረስ፣ እያንዳንዱ ፕሮጀክት ዓላማ ያለው፣ የተጣራ እና ዋጋውን ለመግለጽ ዝግጁ ሆኖ የተዘጋጀ ነው።",
     about_location: "በአዲስ አበባ እና በወልቂጤ፣ ኢትዮጵያ የሚገኝ • ለተመረጡ የሀገር ውስጥ እና የርቀት ስራዎች ክፍት ነው።",
-
-    // FAQ Section
-    faq_super: "ማብራሪያዎች እና ሂደት",
-    faq_title: "ተዘውታሪ ጥያቄዎች እና መልሶች",
-    faq_desc: "ስለ ህንፃ ንድፍ፣ 3D ቪዥዋላይዜሽን፣ የቴክኒክ ሰነዶች እና የብራንድ መለያ ስራዎች ከKB CREATIVE ጋር ለመስራት የሚያስፈልጉ ጠቃሚ መረጃዎች።",
-    faq_q1: "KB CREATIVE ምን አይነት የአርክቴክቸር እና የዲዛይን አገልግሎቶችን ይሰጣል?",
-    faq_a1: "በሶስት ዋና ዋና ዘርፎች እንሰራለን፦ (1) <strong>የቦታ እና የህንፃ ንድፍ</strong> ለመኖሪያ ቤቶች (እንደ ካራ G+2 መኖሪያ)፣ ለውስጥ እድሳት (አኪዩት ኢንጂነሪንግ) እና ለንግድ ማዕከላት (ሜና ሞል)፤ (2) <strong>3D ቪዥዋላይዜሽን</strong> የብርሃን እና የቁሳቁስ እውነተኛ እይታዎችን እና የBIM ሰነዶችን በAutodesk Revit እና D5 Render ማዘጋጀት፤ እና (3) <strong>የብራንድ መለያ ዲዛይን</strong> ሎጎዎችን፣ ፊደላትን እና የማሸጊያ ንድፎችን ያጠቃልላል።",
-    faq_q2: "የፕሮጀክት ዲዛይን እና የማጠናቀቂያ ሂደት እንዴት ይካሄዳል?",
-    faq_a2: "ስራችን በ4 ደረጃዎች ይከናወናል፦ (1) <strong>የቦታ እና የፍላጎት ጥናት</strong>፦ የቦታውን ስፋት፣ አቅጣጫ እና የፀሐይ ብርሃን ሁኔታ መመርመር፤ (2) <strong>የቦታ ክፍፍል እና ቅርፅ ማውጣት</strong>፦ የተግባር አደረጃጀትን ማስተካከል፤ (3) <strong>እውነተኛ 3D ቪዥዋላይዜሽን</strong>፦ የብርሃን እና የቀለማት ሁኔታን በምስል ማሳየት፤ እና (4) <strong>የግንባታ ዝርዝር ሰነዶች</strong>፦ ትክክለኛ መለኪያ ያላቸው ፕላኖች፣ ሴክሽኖች እና ዝርዝር መመሪያዎችን ማዘጋጀት።",
-    faq_q3: "የ3D ቪዥዋላይዜሽን ስራ ለመጀመር ምን አይነት ፋይሎች ያስፈልጋሉ?",
-    faq_a3: "የCAD ፋይሎች (.dwg)፣ የ3D ሞዴሎች (Revit፣ Rhino፣ SketchUp)፣ የPDF ፕላኖች ወይም በእጅ የተሳሉ መለኪያ ያላቸው ስኬቾችን መስጠት ይችላሉ። የቦታውን ፎቶዎች እና የሚፈልጓቸውን የቀለም ምርጫዎች ማካተት ስራውን ያፋጥነዋል።",
-    faq_q4: "ከኢትዮጵያ ውጭ ያሉ አለምአቀፍ ስራዎችን በኦንላይን ይቀበላሉ?",
-    faq_a4: "አዎ። በወልቂጤ ዩኒቨርሲቲ እና በአዲስ አበባ የምንገኝ ቢሆንም፣ በቴሌግራም (<a href=\"https://t.me/Kalegzi_7\" target=\"_blank\" rel=\"noopener\" class=\"faq-inline-link\">@Kalegzi_7</a>)፣ በኢሜይል እና በኦንላይን ስብሰባዎች ከአለም ዙሪያ ካሉ ደንበኞች ጋር በተሳካ ሁኔታ እንሰራለን።",
-    faq_q5: "አንድን ፕሮጀክት ለማጠናቀቅ ምን ያህል ጊዜ ይወስዳል?",
-    faq_a5: "እንደ ስራው ስፋት ይወሰናል፦ ከፍተኛ ጥራት ያላቸው የ3D ምስሎች (ከ3-5 እይታዎች) በ<strong>ከ3 እስከ 7 የስራ ቀናት</strong> ውስጥ ይደርሳሉ። አጠቃላይ የመኖሪያ ህንፃ ዲዛይኖች እና የብራንድ መለያ ስራዎች ከ<strong>1 እስከ 3 ሳምንታት</strong> ሊወስዱ ይችላሉ።",
-    faq_q6: "የህንፃ ንድፍ እና የብራንድ መለያ ስራን በአንድ ላይ ማዘዝ ይቻላል?",
-    faq_a6: "አዎ። የKB CREATIVE አንዱ ልዩ ጥንካሬ የህንፃ ንድፍን ከንግድ ምልክት ጋር አጣምሮ መስራት ነው። ለንግድ ማዕከላት (ለምሳሌ ሜና ሞል) እና ለቢሮዎች የህንፃውን ንድፍ ከውጭ እና ከውስጥ የማስታወቂያ ቦርዶች እና የኮርፖሬት መለያዎች ጋር አቀናጅተን እንሰራለን።",
 
     // Contact Section
     chap_04: "ውይይት እና የስራ ጥያቄ",
     contact_super: "አብረን እንስራ // ያግኙን",
     contact_hero_title: `አብረን <span style="color: var(--brand-yellow);">ድንቅ ነገር</span> እንገንባ።`,
     contact_status: "የስራ ዝግጁነት: ለአርክቴክቸር፣ 3D ቪዥዋላይዜሽን እና ብራንድ ዲዛይን ስራዎች ክፍት ነኝ",
-    contact_intro: `በ<strong>KB CREATIVE</strong> ዋና ዲዛይነር እና የፈጠራ ዳይሬክተር። ለህንፃ ንድፍ፣ ለመኖሪያ እና የውስጥ እድሳት፣ ለ3D ቪዥዋላይዜሽን ወይም ለብራንድ መለያ ስራዎች ዝግጁ ነኝ።`,
+    contact_intro: `በ<strong>KALEEGZIABHER PORTIFOLIO</strong> ዋና ዲዛይነር እና የፈጠራ ዳይሬክተር። ለህንፃ ንድፍ፣ ለመኖሪያ እና የውስጥ እድሳት፣ ለ3D ቪዥዋላይዜሽን ወይም ለብራንድ መለያ ስራዎች ዝግጁ ነኝ።`,
     contact_cv_title: "ሲቪ / ፖርትፎሊዮ ያውርዱ",
     contact_cv_meta: "የ2026 አጠቃላይ ማህደር • ህንፃ እና ብራንድ ሲስተሞች [7.4 MB]",
     inquiry_name_label: "ሙሉ ስምዎት",
     inquiry_email_label: "ኢሜይል አድራሻ",
     inquiry_service_label: "የፕሮጀክቱ አይነት",
     inquiry_brief_label: "የፕሮጀክቱ ዝርዝር እና የቦታ መረጃ",
-    inquiry_submit: "ፕሮፖዛሉን ለKB CREATIVE ይላኩ →",
+    inquiry_submit: "ፕሮፖዛሉን ለKALEEGZIABHER PORTIFOLIO ይላኩ →",
     empty_void_tag: "00 // ምንም ውጤት አልተገኘም",
     empty_void_title: "ከተመረጠው መስፈርት ጋር የሚዛመድ ስራ የለም",
     empty_void_desc: "ሁሉንም 18 ስራዎች ለማየት ማጣሪያውን ያጽዱ።",
     empty_reset_btn: "ማጣሪያውን አጽዳ (ሁሉንም 18 ስራዎች አሳይ) →",
     mob_lang_label: "ቋንቋ:",
     mob_theme_label: "ገጽታ:",
-    footer_rights: "© 2026 KB CREATIVE. መብቱ በህግ የተጠበቀ ነው።",
+    footer_rights: "© 2026 KALEEGZIABHER PORTIFOLIO. መብቱ በህግ የተጠበቀ ነው።",
     skill_arch_1: "የቦታ ንድፍ",
     skill_arch_2: "የአየር ንብረት ተስማሚ ፕላን",
     skill_arch_3: "የግንባታ ዝርዝር ሰነዶች",
@@ -2244,7 +2210,7 @@ function initLanguageEngine() {
     }
     if (serviceSelect && serviceSelect.options.length >= 4) {
       serviceSelect.options[0].text = (currentLang === 'am') ? 'የቦታ አርክቴክቸር እና የመኖሪያ ህንፃ ንድፍ' : 'Spatial Architecture & Residential Design';
-      serviceSelect.options[1].text = (currentLang === 'am') ? 'የብራንድ መለያ ስርዓት (KB CREATIVE)' : 'Brand Identity & System (KB CREATIVE)';
+      serviceSelect.options[1].text = (currentLang === 'am') ? 'የብራንድ መለያ ስርዓት (KALEEGZIABHER PORTIFOLIO)' : 'Brand Identity & System (KALEEGZIABHER PORTIFOLIO)';
       serviceSelect.options[2].text = (currentLang === 'am') ? '3D ቪዥዋላይዜሽን እና ሬንደሪንግ (D5/Lumion)' : '3D Visualization & Cinematic Renders (D5/Lumion)';
       serviceSelect.options[3].text = (currentLang === 'am') ? 'የተቀናጀ የአርክቴክቸር እና የብራንድ ፓኬጅ' : 'Comprehensive Architecture + Brand Package';
     }
@@ -2777,8 +2743,8 @@ window.openCaseStudy = function(projectId, triggerEl) {
 
   document.getElementById('modal-project-title').textContent = project.title;
   document.getElementById('modal-practice-tag').textContent = isAm
-    ? `${project.service || project.practiceLabel} // ስቱዲዮ KB CREATIVE`
-    : `${project.service || project.practiceLabel} // STUDIO KB CREATIVE`;
+    ? `${project.service || project.practiceLabel} // ስቱዲዮ KALEEGZIABHER PORTIFOLIO`
+    : `${project.service || project.practiceLabel} // STUDIO KALEEGZIABHER PORTIFOLIO`;
 
   const softwareList = Array.isArray(project.software) ? project.software : [project.medium];
   const isArch = project.practice === 'architecture';
@@ -2856,7 +2822,7 @@ window.openCaseStudy = function(projectId, triggerEl) {
         <div class="role-icon-badge" aria-hidden="true">★</div>
         <div>
           <div class="modal-role-title">${project.role}</div>
-          <div class="modal-role-subtitle font-mono">${isAm ? 'ስቱዲዮ KB CREATIVE // የቦታ አርክቴክቸር እና የብራንድ ዲዛይን' : 'Studio KB CREATIVE // Spatial Architecture & Visual Identity'}</div>
+          <div class="modal-role-subtitle font-mono">${isAm ? 'ስቱዲዮ KALEEGZIABHER PORTIFOLIO // የቦታ አርክቴክቸር እና የብራንድ ዲዛይን' : 'Studio KALEEGZIABHER PORTIFOLIO // Spatial Architecture & Visual Identity'}</div>
         </div>
       </div>
     </div>
@@ -2937,7 +2903,7 @@ window.openCaseStudy = function(projectId, triggerEl) {
 
           <div class="modal-cta-wrap">
             <a href="https://t.me/Kalegzi_7" target="_blank" rel="noopener" class="btn-brand-yellow modal-cta-btn">
-              <span>${isAm ? 'የስራ ስምምነት ይጀምሩ (KB CREATIVE)' : 'Initiate Collaboration (KB CREATIVE)'}</span>
+              <span>${isAm ? 'የስራ ስምምነት ይጀምሩ (KALEEGZIABHER PORTIFOLIO)' : 'Initiate Collaboration (KALEEGZIABHER PORTIFOLIO)'}</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
