@@ -3,49 +3,7 @@
    Dark-luxury boutique studio: obsidian, ivory, gold.
    ============================================================ */
 
-:root {
-  /* Dark surfaces */
-  --obsidian: #0a0a0a;
-  --charcoal: #121212;
-  --elevated: #171717;
-  --footer-black: #050505;
 
-  /* Light surfaces */
-  --ivory: #fafafa;
-  --card-white: #ffffff;
-
-  /* Text */
-  --text-light: #f5f3ee;
-  --text-muted: #a6a29a;
-  --text-dark: #111111;
-  --text-muted-dark: #5a5752;
-
-  /* Gold */
-  --gold: #c8a252;
-  --gold-bright: #e0bf75;
-  --gold-deep: #8f6f2e;
-  --gold-border: rgba(200, 162, 82, 0.45);
-
-  /* Hairlines */
-  --hairline-light: rgba(255, 255, 255, 0.10);
-  --hairline-light-strong: rgba(255, 255, 255, 0.20);
-  --hairline-dark: rgba(17, 17, 17, 0.10);
-  --hairline-dark-strong: rgba(17, 17, 17, 0.22);
-
-  /* Type */
-  --font-display: 'Outfit', sans-serif;
-  --font-body: 'Plus Jakarta Sans', sans-serif;
-
-  /* Layout */
-  --container: 1180px;
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --header-h: 72px;
-  --section-pad: 112px;
-
-  /* Motion */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
-}
 
 /* ---------- Reset ---------- */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -859,7 +817,7 @@ h1, h2, h3, .package-price, .footer-wordmark { font-family: var(--font-display);
   .main-nav, .header-cta { display: none; }
   .menu-toggle { display: flex; }
   .mobile-drawer { display: flex; }
-  :root { --section-pad: 88px; }
+  
 }
 
 @media (max-width: 640px) {
@@ -882,3 +840,5 @@ h1, h2, h3, .package-price, .footer-wordmark { font-family: var(--font-display);
   }
   .reveal { opacity: 1; transform: none; }
 }
+
+

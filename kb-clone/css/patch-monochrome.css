@@ -1,0 +1,42 @@
+/* Black & White Branding Update */
+:root {
+  /* Surfaces */
+  --obsidian: #000000;
+  --charcoal: #111111;
+  --elevated: #1a1a1a;
+  --footer-black: #000000;
+  --ivory: #ffffff;
+  --card-white: #ffffff;
+
+  /* Text - Pure B&W */
+  --text-light: #ffffff;
+  --text-muted: #888888;
+  --text-dark: #000000;
+  --text-muted-dark: #666666;
+
+  /* Gold - REMOVED (Replaced with monochrome) */
+  --gold: #ffffff;
+  --gold-bright: #ffffff;
+  --gold-deep: #dddddd;
+  --gold-border: #444444;
+
+  /* Hairlines */
+  --hairline-light: rgba(255, 255, 255, 0.2);
+  --hairline-light-strong: rgba(255, 255, 255, 0.4);
+  --hairline-dark: rgba(0, 0, 0, 0.2);
+  --hairline-dark-strong: rgba(0, 0, 0, 0.4);
+}
+
+/* Remove gold effects */
+.btn-gold { background: #ffffff; color: #000000; border: 1px solid #ffffff; }
+.btn-gold:hover { background: #000000; color: #ffffff; border-color: #ffffff; }
+.gold { color: #ffffff !important; }
+.eyebrow { color: #ffffff; }
+.eyebrow-rule { background: #ffffff; }
+.package-featured { border: 2px solid #ffffff; }
+.package-list li::before { color: #ffffff; }
+.testimonial-avatar { border-color: #ffffff; color: #ffffff; }
+.channel-icon, .channel-arrow { color: #ffffff; }
+
+/* Existing layout styles (unchanged) */
+/* ... (the rest of the styles.css remains the same) ... */
